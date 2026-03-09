@@ -1,0 +1,63 @@
+
+.wrap {
+	padding: 30rpx;
+	position: relative; /* 使wrap相对定位 */
+	z-index: 1; /* 确保wrap在背景之上 */
+	min-height: 100vh; /* 确保wrap至少占满整个视口高度 */
+}
+.swiper {
+	height: 300rpx; /* 设置轮播图的高度 */
+	margin-bottom: 30rpx; /* 给轮播图和下方内容之间留点间距 */
+	border-radius: 20rpx; /* 添加圆角效果 */
+	overflow: hidden; /* 确保圆角效果生效 */
+}
+.swiper-image {
+	width: 100%; /* 使图片宽度自适应 */
+	height: 100%; /* 使图片高度自适应 */
+}
+.dev-area {
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+}
+.dev-cart {
+	height: 150rpx;
+	width: 320rpx;
+	border-radius: 100rpx;
+	margin-top: 30rpx;
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	box-shadow: 0 0 15rpx #ccc;
+	background: rgba(255, 255, 255, 0.8); /* 添加半透明背景以增强可读性 */
+}
+.dev-name {
+	font-size: 20rpx;
+	text-align: center;
+	color: #6d6d6d;
+}
+.dev-logo {
+	width: 70rpx;
+	height: 70rpx;
+	margin-top: 10rpx;
+}
+.dev-data {
+	font-size: 50rpx;
+	color: #6d6d6d;
+}
+
+/* 添加背景图片样式 */
+.wrap::before {
+	content: '';
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background-image: url(/static/beijin.jpg); /* 替换为你的背景图片路径 */
+	background-size: cover; /* 背景图片覆盖整个页面 */
+	background-position: center; /* 背景图片居中 */
+	background-repeat: no-repeat; /* 不重复背景图片 */
+	z-index: -1; /* 确保背景在内容后面 */
+}
+
